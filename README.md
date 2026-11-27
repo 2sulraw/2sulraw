@@ -33,7 +33,7 @@ and media through `aria2c` and `yt-dlp`, in a small native Rust app built with e
 ### [WinRust](https://github.com/Lemxy/WinRust)
 
 A Rust rebuild of the Windows shell — taskbar, File Explorer, file search and Task
-Manager — native, tiny and fast. I work on the topbar, including the Alt+Tab switcher.
+Manager — native, tiny and fast.
 
 `Rust` · `Win32` · `open source`
 
