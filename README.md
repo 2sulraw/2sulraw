@@ -21,10 +21,21 @@ code; designed for minimal RAM and near-flat scaling as tabs grow.
 
 ### [MoonHunt Download Manager](https://github.com/2sulraw/MoonHunt-DownloadManager)
 
-A desktop download manager built with Tauri 2 and bundled with `aria2c`. Fast
-multi-connection downloads in a small native shell.
+A fast, lightweight desktop download manager: multi-connection HTTP/FTP, torrents
+and media through `aria2c` and `yt-dlp`, in a small native Rust app built with egui.
 
-`Vue` · `Tauri` · `TypeScript` · `Rust`
+`Rust` · `egui` · `aria2` · `yt-dlp`
+
+---
+
+## Contributing to
+
+### [WinRust](https://github.com/Lemxy/WinRust)
+
+A Rust rebuild of the Windows shell — taskbar, File Explorer, file search and Task
+Manager — native, tiny and fast. I work on the topbar, including the Alt+Tab switcher.
+
+`Rust` · `Win32` · `open source`
 
 ---
 
