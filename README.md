@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:58A6FF,50:7C9EFF,100:BC8CFF&text=2sulraw&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20small%2C%20fast%20software&descAlignY=58&descSize=20" alt="2sulraw" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:58A6FF,50:7C9EFF,100:BC8CFF&text=2sulraw&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="2sulraw" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=BC8CFF&center=true&vCenter=true&width=620&lines=Browser+engines+from+scratch;Tiny+native+tools+in+Rust;C%2B%2B+curiosity%2C+TypeScript+comfort" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=BC8CFF&center=true&vCenter=true&width=620&lines=Programming+for+fun" alt="Programming for fun" />
 
 [![Profile Views](https://komarev.com/ghpvc/?username=2sulraw&style=for-the-badge&color=58A6FF&label=views)](https://github.com/2sulraw)
 [![Followers](https://img.shields.io/github/followers/2sulraw?style=for-the-badge&color=58A6FF&labelColor=181717&label=followers)](https://github.com/2sulraw?tab=followers)
