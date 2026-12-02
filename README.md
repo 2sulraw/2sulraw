@@ -29,10 +29,14 @@ I mostly do things for fun, and I try to learn from them.
 
 <div align="center">
 
-<img width="49%" src="https://streak-stats.demolab.com?user=2sulraw&theme=github-dark-blue&hide_border=true&background=00000000&stroke=58A6FF&ring=BC8CFF&fire=BC8CFF&currStreakLabel=58A6FF" alt="Streak" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=2sulraw&theme=github_dark" alt="Languages" />
+<img width="49%" src="https://streak-stats.demolab.com?user=2sulraw&theme=tokyonight&hide_border=true&background=00000000&stroke=58A6FF&ring=BC8CFF&fire=BC8CFF&currStreakLabel=58A6FF" alt="Streak" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=2sulraw&theme=tokyonight" alt="Languages" />
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2sulraw&theme=github_dark" alt="Contribution summary" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/2sulraw/2sulraw/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/2sulraw/2sulraw/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/2sulraw/2sulraw/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
