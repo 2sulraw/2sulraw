@@ -12,17 +12,7 @@
 
 ## About
 
-I build **browsers, download managers and developer tools** — mostly in **Rust**, with a soft spot for TypeScript and things written from scratch. Minimal RAM, flat scaling, no bloat.
-
-## Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=rust,ts,js,vue,bash,git,github&theme=dark" alt="Rust, TypeScript, JavaScript, Vue, Bash, Git, GitHub" />
-
-<img src="https://skillicons.dev/icons?i=html,css,nodejs,vite,linux,regex&theme=dark" alt="HTML, CSS, Node.js, Vite, Linux, Regex" />
-
-</div>
+I mostly do things for fun, and I try to learn from them.
 
 ## Featured
 
@@ -39,10 +29,10 @@ I build **browsers, download managers and developer tools** — mostly in **Rust
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=2sulraw&theme=github-dark-blue&hide_border=true&background=00000000&stroke=58A6FF&ring=BC8CFF&fire=BC8CFF&currStreakLabel=58A6FF" alt="Streak" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2sulraw&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000&langs_count=8" alt="Top languages" />
+<img width="49%" src="https://streak-stats.demolab.com?user=2sulraw&theme=github-dark-blue&hide_border=true&background=00000000&stroke=58A6FF&ring=BC8CFF&fire=BC8CFF&currStreakLabel=58A6FF" alt="Streak" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=2sulraw&theme=github_dark" alt="Languages" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=2sulraw&theme=github-compact&bg_color=00000000&color=58A6FF&line=BC8CFF&point=ffffff&hide_border=true&area=true" alt="Contribution activity" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2sulraw&theme=github_dark" alt="Contribution summary" />
 
 </div>
 
