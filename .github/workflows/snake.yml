@@ -18,8 +18,8 @@ jobs:
         with:
           github_user_name: 2sulraw
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#FF8A00&color_dots=#ebedf0,#ffd8a8,#ffb066,#ff8a00,#e06a00
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#FF8A00&color_dots=#161b22,#3d1f00,#7a3d00,#b85c00,#ff8a00
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
