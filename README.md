@@ -18,12 +18,12 @@ I mostly do things for fun, and I try to learn from them.
 
 | Project | What it is |
 | :--- | :--- |
-| **[Mazda Browser](https://github.com/2sulraw/mazda-browser)** | A browser engine from scratch in Rust ΓÇö HTML/CSS parser, layout, CPU rasterizer and its own JavaScript interpreter. |
+| **[Mazda Browser](https://github.com/2sulraw/mazda-browser)** | A browser engine from scratch in Rust — HTML/CSS parser, layout, CPU rasterizer and its own JavaScript interpreter. |
 | **[MoonHunt Download Manager](https://github.com/2sulraw/MoonHunt-DownloadManager)** | A tiny native download manager for HTTP/FTP, torrents and media via `aria2c` + `yt-dlp`, built with egui. |
-| **[WinRust](https://github.com/Lemxy/WinRust)** | Contributing to a Rust rebuild of the Windows shell ΓÇö taskbar, Explorer, search and Task Manager. |
-| **[TrueSearchMCP](https://github.com/2sulraw/TrueSearchMCP)** | An MCP server for Google & YouTube search using real browser cookies ΓÇö no API keys required. |
+| **[WinRust](https://github.com/Lemxy/WinRust)** | Contributing to a Rust rebuild of the Windows shell — taskbar, Explorer, search and Task Manager. |
+| **[TrueSearchMCP](https://github.com/2sulraw/TrueSearchMCP)** | An MCP server for Google & YouTube search using real browser cookies — no API keys required. |
 
-<sub>Also building: [MoonHunt Extension](https://github.com/2sulraw/MoonHunt-Extension) ┬╖ [Spotify Playlist Bridge](https://github.com/2sulraw/moonhunt-spotify-playlist-bridge)</sub>
+<sub>Also building: [MoonHunt Extension](https://github.com/2sulraw/MoonHunt-Extension) · [Spotify Playlist Bridge](https://github.com/2sulraw/moonhunt-spotify-playlist-bridge)</sub>
 
 ## Stats
 
