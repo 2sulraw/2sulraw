@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF8A00,50:FF5E00,100:000000&text=2sulraw&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="2sulraw" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:FF8A00,50:FF5E00,100:000000&text=2sulraw&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="2sulraw" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=FF8A00&center=true&vCenter=true&width=620&lines=Programming+for+fun" alt="Programming for fun" />
 
@@ -26,6 +26,6 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:000000,50:FF5E00,100:FF8A00&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=80&color=0:000000,50:FF5E00,100:FF8A00&section=footer" />
 
 </div>
