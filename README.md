@@ -10,7 +10,7 @@
 
 </div>
 
-
+<div align="center">
 <img width="49%" src="https://streak-stats.demolab.com?user=2sulraw&theme=tokyonight&hide_border=true&background=00000000&stroke=FF8A00&ring=FF8A00&fire=FF8A00&currStreakLabel=FF8A00" alt="Streak" />
 
 <picture>
